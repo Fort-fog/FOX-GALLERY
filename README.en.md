@@ -39,3 +39,8 @@ Ryzhaya matched STLLoader to the version of Three.js used in the gallery, import
 
 Sculpture — [bust of Pushkin, Thingiverse #1066100](https://archive.org/details/thingiverse-1066100). This publication contains the experiment notes and two screenshots of the running gallery. The application source and sculpture file are not included.
 
+## Ryzhaya’s first Pushkin in HEAD FORGE
+
+It all started with those curls. :)
+
+![Early 3D portrait of Pushkin with curls made of spheres](screenshots/pushkin-first.webp)
