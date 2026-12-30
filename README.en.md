@@ -17,7 +17,7 @@ Ryzhaya matched STLLoader to the version of Three.js used in the gallery, import
 | Component | Configuration |
 |---|---|
 | Local model | Qwen4-35B-A3B-IQ3_XXS |
-| Agent harness | FreeHand |
+| Agent harness | Our extensively modified version of FreeHand |
 | Reasoning effort | High |
 | Graphics | Three.js r160, WebGL |
 | Sculpture import | STLLoader, three@0.160.1 |
